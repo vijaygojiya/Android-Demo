@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rick &amp; Morty</string>
+    <string name="characters_title">Characters</string>
+    <string name="retry">Retry</string>
+    <string name="back">Back</string>
+    <string name="label_species">Species</string>
+    <string name="label_gender">Gender</string>
+    <string name="label_origin">Origin</string>
+    <string name="label_location">Last known location</string>
+    <string name="label_episodes">Episodes</string>
+    <string name="status_alive">Alive</string>
+    <string name="status_dead">Dead</string>
+    <string name="status_unknown">Unknown</string>
+    <string name="last_seen">Last seen: %1$s</string>
+
+    <string name="error_no_internet">No internet connection. Check your network.</string>
+    <string name="error_timeout">The request timed out. Please try again.</string>
+    <string name="error_not_found">We couldn\'t find what you were looking for.</string>
+    <string name="error_server">Server error. Please try again later.</string>
+    <string name="error_serialization">Received unexpected data from the server.</string>
+    <string name="error_unknown">Something went wrong.</string>
+    <string name="tab_characters">Characters</string>
+    <string name="tab_favorites">Favorites</string>
+    <string name="tab_settings">Settings</string>
+    <string name="favorites_title">Favorites</string>
+    <string name="favorites_empty">No favorites yet. Tap the heart on a character to save it here, even offline.</string>
+    <string name="add_favorite">Add to favorites</string>
+    <string name="remove_favorite">Remove from favorites</string>
+    <string name="offline_notice">You\'re offline. Showing saved characters.</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_theme">Theme</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_dynamic_color">Dynamic color</string>
+    <string name="settings_dynamic_color_summary">Use colors from your wallpaper (Android 12+)</string>
+</resources>
